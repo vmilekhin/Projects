@@ -1,0 +1,3 @@
+[submodule "projects/module10-llm-is"]
+	path = projects/module10-llm-is
+	url = git@github.com:vmilekhin/module10-llm-is.git
