@@ -10,6 +10,7 @@
 - [ml-quality-module7] (https://github.com/vmilekhin/ml-quality-module7.git) - Модуль 7: Качество и сопровождение кода. 
 - [ml-api-module8](https://github.com/vmilekhin/ml-api-module8) - Модуль 8: Создание ML API и сервисов (FastAPI, Pydantic, PyTorch, Batch-запросы).
 - [ml-security-module9](https://github.com/vmilekhin/ml-security-module9) — Модуль 9: Безопасность AI/ML (Data Poisoning, FGSM, Inversion, Membership Inference).
+- [module10-llm-is](https://github.com/vmilekhin/module10-llm-is) — LLM как компонент ИС
 - [stock_prediction](https://github.com/vmilekhin/stock_prediction) - Курсовая работа: Предсказание курса акций (PostgreSQL + ARIMA + Streamlit).
 
 🎓 Адаптационный курс по машинному обучению и математике
