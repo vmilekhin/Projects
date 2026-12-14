@@ -9,5 +9,4 @@
 	url = git@github.com:vmilekhin/seminar11.git
 [submodule "projects/seminar11-mongo"]
 	path = projects/seminar11-mongo
-	url = git@github.com:vmilekhin/seminar11.git
-	branch = mongo-experiment
+	url = git@github.com:vmilekhin/seminar11-mongo.git
