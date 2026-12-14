@@ -4,3 +4,6 @@
 [submodule "projects/module10-storage-lab"]
 	path = projects/module10-storage-lab
 	url = git@github.com:vmilekhin/module10-storage-lab.git
+[submodule "projects/seminar11"]
+	path = projects/seminar11
+	url = git@github.com:vmilekhin/seminar11.git
