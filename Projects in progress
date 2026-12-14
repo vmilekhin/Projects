@@ -39,3 +39,9 @@
 - [vpn-hub](https://github.com/vmilekhin/vpn-hub) — Личный VPN-хаб с разделением трафика.
 - [karkusha-crm](https://github.com/vmilekhin/karkusha-crm) — CRM для логопедического центра.
 - [balloons-shop](https://github.com/vmilekhin/balloons-shop) — CRM для воздушных шаров.
+
+
+## Модули
+- [module10-llm-is](https://github.com/vmilekhin/module10-llm-is) — LLM как компонент ИС
+- [module10-storage-lab](https://github.com/vmilekhin/module10-storage-lab) — инфраструктура хранения (лабораторный практикум)
+- [seminar11](https://github.com/vmilekhin/seminar11) — интеграция хранения с AI/ML
