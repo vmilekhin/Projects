@@ -10,3 +10,6 @@
 [submodule "projects/seminar11-mongo"]
 	path = projects/seminar11-mongo
 	url = git@github.com:vmilekhin/seminar11-mongo.git
+[submodule "projects/mini_project_ts"]
+	path = projects/mini_project_ts
+	url = git@github.com:vmilekhin/mini_project_ts.git
